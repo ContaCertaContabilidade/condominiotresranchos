@@ -2440,7 +2440,7 @@
       {
        "d": "LIMPEZA DO CONDOMÍNIO",
        "v": 300.0,
-       "p": "FALTA ASSINATURA"
+       "p": ""
       }
      ]
     },
@@ -2493,12 +2493,190 @@
    "fin_fr": 892.97,
    "rec": 11811.9,
    "desp": 9049.33
+  },
+  {
+   "id": "112026",
+   "mes": 11,
+   "ano": 2026,
+   "ant_cc": 2267.02,
+   "ant_fr": 892.97,
+   "receitas": [
+    {
+     "d": "RECEITAS COM TAXA PRINCIPAL",
+     "v": 11912.59
+    }
+   ],
+   "grupos": [
+    {
+     "t": "DESPESAS COM ADMINISTRAÇÃO",
+     "total": 3242.68,
+     "itens": [
+      {
+       "d": "SALARIO DA SÍNDICA",
+       "v": 1442.68,
+       "p": ""
+      },
+      {
+       "d": "CONTABILIDADE",
+       "v": 600.0,
+       "p": ""
+      },
+      {
+       "d": "HONORÁRIO ADVOCATÍCIO - NFS-e 575",
+       "v": 1200.0,
+       "p": ""
+      }
+     ]
+    },
+    {
+     "t": "DESPESAS COM CONCESSIONÁRIAS",
+     "total": 1811.74,
+     "itens": [
+      {
+       "d": "ÁGUA - SANEAGO - OUTUBRO/2026",
+       "v": 766.55,
+       "p": ""
+      },
+      {
+       "d": "CLARO REF. OUTUBRO/2026",
+       "v": 51.99,
+       "p": ""
+      },
+      {
+       "d": "ENERGIA - EQUATORIAL - OUTUBRO/2026",
+       "v": 993.2,
+       "p": ""
+      }
+     ]
+    },
+    {
+     "t": "DESPESAS COM LIMPEZA",
+     "total": 1145.7,
+     "itens": [
+      {
+       "d": "TAXA DE LIXO - RECOL NF 317",
+       "v": 1145.7,
+       "p": ""
+      }
+     ]
+    },
+    {
+     "t": "DESPESAS COM IMPOSTOS E ENCARGOS SOCIAIS",
+     "total": 1963.62,
+     "itens": [
+      {
+       "d": "INSS - COMPETÊNCIA 09/2026 (PAGO EM ATRASO, COM MULTA E JUROS)",
+       "v": 535.71,
+       "p": ""
+      },
+      {
+       "d": "INSS - COMPETÊNCIA 10/2026",
+       "v": 502.51,
+       "p": ""
+      },
+      {
+       "d": "ISS RETIDO - COMPETÊNCIA 02/2026",
+       "v": 88.98,
+       "p": ""
+      },
+      {
+       "d": "ISS RETIDO - COMPETÊNCIA 03/2026",
+       "v": 50.33,
+       "p": ""
+      },
+      {
+       "d": "ISS RETIDO - COMPETÊNCIA 04/2026",
+       "v": 62.27,
+       "p": ""
+      },
+      {
+       "d": "ISS RETIDO - COMPETÊNCIA 05/2026",
+       "v": 55.04,
+       "p": ""
+      },
+      {
+       "d": "ISS RETIDO - COMPETÊNCIA 06/2026",
+       "v": 115.72,
+       "p": ""
+      },
+      {
+       "d": "ISS RETIDO - COMPETÊNCIA 07/2026",
+       "v": 114.59,
+       "p": ""
+      },
+      {
+       "d": "ISS RETIDO - COMPETÊNCIA 08/2026",
+       "v": 114.02,
+       "p": ""
+      },
+      {
+       "d": "ISS RETIDO - COMPETÊNCIA 09/2026",
+       "v": 143.62,
+       "p": ""
+      },
+      {
+       "d": "ISS RETIDO - COMPETÊNCIA 10/2026",
+       "v": 95.14,
+       "p": ""
+      },
+      {
+       "d": "ISS RETIDO - COMPETÊNCIA 01/2026",
+       "v": 85.69,
+       "p": ""
+      }
+     ]
+    },
+    {
+     "t": "DESPESAS DIVERSAS",
+     "total": 972.94,
+     "itens": [
+      {
+       "d": "TROCA DE REFLETOR E SENSOR DE PRESENÇA - NFS-e 3",
+       "v": 300.0,
+       "p": ""
+      },
+      {
+       "d": "SEGURO",
+       "v": 272.94,
+       "p": "FALTA DOC"
+      },
+      {
+       "d": "RETIRADA DAS PLANTAS DA PORTARIA",
+       "v": 400.0,
+       "p": "FALTA ASSINATURA"
+      }
+     ]
+    },
+    {
+     "t": "DESPESAS BANCÁRIAS",
+     "total": 55.0,
+     "itens": [
+      {
+       "d": "INTEGRALIZAÇÃO DE CAPITAL - SICOOB",
+       "v": 25.0,
+       "p": ""
+      },
+      {
+       "d": "PACOTE DE SERVIÇOS BANCÁRIOS",
+       "v": 30.0,
+       "p": ""
+      }
+     ]
+    }
+   ],
+   "fr_despesas": [],
+   "aplicacao": 3000.0,
+   "fin_cc": 1987.93,
+   "fin_fr": 3892.97,
+   "rec": 11912.59,
+   "desp": 9191.68
   }
  ],
  "pdfs": {
   "082026": "pdf/082026.pdf",
   "092026": "pdf/092026.pdf",
-  "102026": "pdf/102026.pdf"
+  "102026": "pdf/102026.pdf",
+  "112026": "pdf/112026.pdf"
  },
  "base": [
   "042025",
@@ -2519,7 +2697,8 @@
   "082026"
  ],
  "alterados": [
-  "102026"
+  "102026",
+  "112026"
  ],
  "pdfs_base": {
   "082026": "pdf/082026.pdf"
